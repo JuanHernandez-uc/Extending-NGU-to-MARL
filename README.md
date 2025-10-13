@@ -1,37 +1,37 @@
-# Proyecto-RL: From Solo to Squad: Extending NGU's to Multi-Agent RL
+# Extending NGU to Multi-Agent RL: A Preliminary Study
 
-Este repositorio contiene las implementaciones, experimentos y análisis utilizados para el paper sobre la extensión del algoritmo **Never Give Up (NGU)** a entornos multi-agente.
+This repository contains the implementations, experiments, and analyses used in the paper about extending the **Never Give Up (NGU)** algorithm to multi-agent environments.
 
 ---
 
-## Estructura del repositorio
+## Repository Structure
 
 - **BasicDQN/**  
-  Implementación base de DQN sobre la cual se construyeron los experimentos posteriores.
+  DQN implementation on which all subsequent experiments were built.
 
 - **Analisis/**  
-  Scripts y notebooks de validación que comprueban que la implementación de DQN funciona correctamente.
+  Scripts and notebooks that verify the correctness of the DQN implementation.
 
 - **Experiments/**  
-  Investigación preliminar con **MultiDQN** en diferentes ambientes antes de extender NGU.
+  Preliminary research with **MultiDQN** in different environments prior to extending NGU.
 
 - **NGU/**  
-  Código completo necesario para correr **Never Give Up (NGU)** en entornos de un solo agente.
+  Full implementation of **Never Give Up (NGU)** for single-agent environments.
 
 - **NGUMultiAgent/**  
-  Extensión de NGU para múltiples agentes.  
-  - `NGUMulti.py`: implementación principal de Multi-NGU.  
-  - `save_runs_simple_tag_multi_dqn_shared_buffer.ipynb`: experimentos de baseline con Multi-DQN usando buffer compartido.  
-  - `save_runs_simple_tag_multi_dqn.ipynb`: experimentos de baseline con Multi-DQN sin buffer compartido.  
-  - `save_runs_simple_tag_shared_buffer.ipynb`: experimentos de Multi-NGU con buffer compartido (se puede desactivar en la celda respectiva).  
-  - `save_runs_simple_tag_shared_buffer_heterogenous_beta.ipynb`: experimentos con la variante de **β heterogéneo**.  
+  Extension of NGU to multiple agents.  
+  - `NGUMulti.py`: main implementation of Multi-NGU.  
+  - `save_runs_simple_tag_multi_dqn_shared_buffer.ipynb`: baseline experiments with Multi-DQN using a shared buffer.  
+  - `save_runs_simple_tag_multi_dqn.ipynb`: baseline experiments with Multi-DQN without a shared buffer.  
+  - `save_runs_simple_tag_shared_buffer.ipynb`: Multi-NGU experiments with a shared buffer (can be disabled in the respective cell).  
+  - `save_runs_simple_tag_shared_buffer_heterogenous_beta.ipynb`: experiments with the **heterogeneous β** variant.
 
 - **NGUMultiNovelty/**  
-  Extensión de NGU con **compartición de novedad**.  
-  - `NGUMulti.py`: implementación principal de Multi-NGU con novedad compartida.  
-  - `contrastive.py`: módulo para entrenar el embedding de estados usando aprendizaje contrastivo.  
-  - `cosine_registry.py`: utilidades para calcular y registrar similitudes basadas en coseno.  
-  - `save_runs_simple_tag_shared_buffer.ipynb`: experimentos de novedad compartida con buffer compartido (se puede desactivar en la celda respectiva).
+  Extension of NGU with **novelty sharing**.  
+  - `NGUMulti.py`: main implementation of Multi-NGU with shared novelty.  
+  - `contrastive.py`: module for training state embeddings via contrastive learning.  
+  - `cosine_registry.py`: utilities for computing and logging cosine-based similarities.  
+  - `save_runs_simple_tag_shared_buffer.ipynb`: shared-novelty experiments with a shared buffer (can be disabled in the respective cell).
 
 - **Paper Results/**  
-  Contiene los resultados de los experimentos en formato `.csv` y el script para generar las figuras presentadas en el paper.  
+  Contains experimental results in `.csv` format and the script used to generate the figures presented in the paper.
